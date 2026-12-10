@@ -210,3 +210,5 @@ Apache License 2.0. Copyright 2026 INWAY AG. See [LICENSE](LICENSE) and
 
 The installer embeds Manrope fonts under the SIL Open Font License. That
 license applies to the fonts only, not to the installer.
+
+See the release workflow for how installer artifacts are published.
